@@ -1,6 +1,6 @@
 ### Olá pessoal, sejam bem vindos ao meu GitHub 👋
 
-<p> Meu nome é Ana Júlia Magaroti, tenho 20 anos e concluí 2 cursos na instituição do Centro Paula Souza, um técnico na Etec juntamente com o colegial, e o outro tecnólogo na Fatec, ambos em Jales e na área da técnologia!      
+<p> Meu nome é Ana Júlia Magaroti, tenho 21 anos e concluí 2 cursos na instituição do Centro Paula Souza, um técnico na Etec juntamente com o colegial, e o outro tecnólogo na Fatec, ambos em Jales e na área da técnologia!      
 </p>
 <div style="display: inline_block">
 
